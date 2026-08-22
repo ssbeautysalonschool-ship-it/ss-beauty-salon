@@ -1,0 +1,8 @@
+{
+  "name": "Remix SS Beauty Unisex Salon \u0026 School",
+  "description": "Premium unisex salon, bridal makeup studio, spa, and professional beauty training school in Siwan, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
